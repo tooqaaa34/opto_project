@@ -1,0 +1,2 @@
+model,validation_accuracy,validation_macro_f1,best_objective_value,optimization_algorithm,number_of_particles,number_of_iterations
+XAI classifier - PSO optimized,0.9993333333333333,0.998843000631922,0.0011569993680780044,PSO,8,10

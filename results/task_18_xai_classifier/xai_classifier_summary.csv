@@ -1,0 +1,2 @@
+model,validation_accuracy,validation_macro_f1
+XAI classifier (before optimization),0.9991666666666666,0.9982541276765486

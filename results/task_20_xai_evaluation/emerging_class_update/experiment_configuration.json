@@ -1,0 +1,16 @@
+{
+  "emerging_class": "LOW",
+  "unknown_label_before_update": "UNKNOWN",
+  "update_source": "results/feature_selection/selected_dataset/train_selected.csv (LOW rows only)",
+  "test_source": "results/task_11_evaluation/datasets/emerging_class_test.csv",
+  "test_used_for_training_or_threshold": false,
+  "update_fractions": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "update_pool_size": 799,
+  "unknown_threshold": 0.9854197434021972,
+  "shap_alignment": "Initial 3-class model has no LOW attribution output; missing LOW SHAP columns are zero-filled to preserve the Task 18 32-column schema.",
+  "seed": 42
+}

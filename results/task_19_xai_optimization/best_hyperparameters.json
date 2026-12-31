@@ -1,0 +1,22 @@
+{
+    "optimization_algorithm": "Particle Swarm Optimization",
+    "classifier": "MLP Neural Network",
+    "objective": "Minimize 1 - Validation Macro-F1",
+    "best_hyperparameters": {
+        "hidden_layer_sizes": [
+            64,
+            32,
+            16
+        ],
+        "activation": "tanh",
+        "learning_rate_init": 0.00045898241814956476,
+        "alpha": 0.00013400367243354805,
+        "batch_size": 64
+    },
+    "best_objective_value": 0.0011569993680780044,
+    "validation_accuracy": 0.9993333333333333,
+    "validation_macro_f1": 0.998843000631922,
+    "number_of_particles": 8,
+    "number_of_iterations": 10,
+    "random_state": 42
+}
