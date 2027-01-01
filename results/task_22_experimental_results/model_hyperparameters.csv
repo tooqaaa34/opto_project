@@ -1,0 +1,5 @@
+model,source,optimization_algorithm,input_features,hidden_layer_sizes,activation,solver,learning_rate_init,alpha,batch_size,max_iter,early_stopping,validation_fraction,n_iter_no_change,random_state
+Baseline,results/missing_values_comparison/best_model.joblib,None,8,"(64, 32)",relu,adam,0.001,0.0001,auto,300,True,0.1,20,42
+Optimized,results/hyperparameter_optimization/best_optimized_mlp.joblib,PSO,8,"(64, 32, 16)",tanh,adam,0.0078422479411037,0.0016859011759260006,64,300,True,0.1,20,42
+XAI Retrained,results/task_18_xai_classifier/xai_classifier.joblib,None,32,"(64,)",relu,adam,0.001,0.0001,auto,300,True,0.1,10,42
+XAI Optimized,results/task_19_xai_optimization/best_xai_classifier.joblib,PSO,32,"(64, 32, 16)",tanh,adam,0.00045898241814956476,0.00013400367243354805,64,300,True,0.1,20,42
